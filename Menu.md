@@ -1,1 +1,1 @@
-Welcome to the Atividades-ERPS wiki!
+[Cadastro] (link)
