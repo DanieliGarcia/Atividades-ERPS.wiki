@@ -1,0 +1,39 @@
+### NOME
+Cadastrar Turma
+
+### DESCRIÇÃO
+Efetuar o cadastro de turmas no sistema
+
+### ATORES
+1. Secretária
+
+### PRÉ-CONDIÇÕES
+1. Cadastro de curso
+2. Cadastro de disciplina
+
+### FLUXO PRINCIPAL
+1. Usuário acessa o cadastro de turmas
+2. Sistema exibe as turmas já cadastradas
+3. Usuário seleciona opção "INCLUIR"
+4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+5. Usuário preenche todos os campos e clica em "SALVAR"
+6. Sistema valida as informações de acordo com as regras: RN1, RN2
+7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+
+### FLUXOS ALTERNATIVOS
+**{Fluxo alternativo)**
+1. {Passo 1}
+2. {Passo 2}
+3. {Passo 3}
+
+### ESTRUTURA DE DADOS
+**TURMA**
+1. NOME
+2. DISCIPLINA
+3. TURNO
+4. CURSO
+5. ANO LETIVO
+
+
+### REGRAS DE NEGÓCIO
+**(RN1)** {Regra de negócio 1)da
