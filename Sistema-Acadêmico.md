@@ -26,10 +26,12 @@
 3. {Passo 3}
 
 ### ESTRUTURA DE DADOS
-**{Estrutura de Dados}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**{Turma}**
+1. {Nome}
+2. {Turno}
+3. {Curso}
+4. {Disciplina}
+5. {Ano Letivo}
 
 ### REGRAS DE NEGÓCIO
 **(RN1) {Regras de Negócio 1}**
