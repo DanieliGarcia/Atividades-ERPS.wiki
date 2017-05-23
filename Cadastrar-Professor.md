@@ -1,5 +1,5 @@
 ### NOME
-Cadastrar Turma
+Cadastrar Professor
 
 ### DESCRIÇÃO
 Efetuar o cadastro de turmas no sistema
