@@ -12,12 +12,12 @@ Efetuar o cadastro de Responsavel pelo Aluno no sistema
 2. Cadastro de curso
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de responsavel
-2. Sistema exibe a listagem dos responsaveis já cadastrados
+1. Usuário acessa o cadastro de Responsavel
+2. Sistema exibe a listagem dos Responsaveis já cadastrados
 3. Usuário seleciona opção "INCLUIR"
 4. Usuário digita o CPF do aluno, sistema valida a regra RN1, se já for cadastrado o sistema pede para confirmar os dados. 
 5. Usuário escolhe a opção de SALVAR caso não tenha alterações ou de ALTERAR se houver. 
-6. Sistema exibe a tela de cadastro de professor, com os seguintes campos: NOME, DATA_NASCIMENTO, DOCUMENTO_IDENTIFICACAO, NOME_MAE, NOME_PAI, ENDERECO, BAIRRO, CIDADE 
+6. Sistema exibe a tela de cadastro de professor, com os seguintes campos: NOME, DATA_NASCIMENTO, DOCUMENTO_IDENTIFICACAO, NOME_MAE, NOME_PAI, ENDERECO, BAIRRO, CIDADE,TELEFONE_RESIDENCIAL,TELEFONE_CELULAR.
 7. Usuário preenche todos os campos e clica em "SALVAR"
 8. Sistema valida as informações de acordo com a regra: RN2
 9. O sistema solicitará o cadastro do responsavel pelo aluno. 
@@ -45,8 +45,8 @@ Efetuar o cadastro de Responsavel pelo Aluno no sistema
 8. COMPLEMENTO
 9. BAIRRO
 10. CIDADE
-11. ESCOLARIDADE
-12. DISCIPLINA
+11. TELEFONE RESIDENCIAL
+12. TELEFONE CELULAR
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** Validar o CPF do responsavel
