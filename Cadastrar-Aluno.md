@@ -25,18 +25,23 @@ Efetuar o cadastro de alunos no sistema
 10. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-**Nome da Turma Duplicado**
+**CPF do Aluno duplicado**
 1. Sistema valida regra de negócio RN1
-2. Sistema exibe mensagem " Já existe turma com o mesmo nome"
+2. Sistema exibe mensagem " Já existe aluno cadastrado com o CPF informado, atualize o cadastro ou informe outro CPF válido"
 
 
 ### ESTRUTURA DE DADOS
-**TURMA**
+**ALUNO**
 1. NOME
-2. DISCIPLINA
-3. TURNO
-4. CURSO
-5. ANO LETIVO
+2. DATA DE NASCIMENTO
+3. DOCUMENTO DE IDENTIFICACAO
+4. NOME PAI
+5. NOME MAE
+6. RUA
+7. NUMERO DA RESIDENCIA
+8. COMPLEMENTO
+9. BAIRRO
+10. CIDADE
 
 
 ### REGRAS DE NEGÓCIO
