@@ -3,5 +3,5 @@
  - [ Cadastro de Professor](https://github.com/DanieliGarcia/Atividades-ERPS.wiki.git)
  - [ Cadastro de Responsável]
  - [ Cadastro de Turma ](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastro)
- - [ Cadastro de Disciplina]
+ - [ Cadastro de Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
   
