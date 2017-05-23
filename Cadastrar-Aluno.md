@@ -18,7 +18,7 @@ Efetuar o cadastro de alunos no sistema
 3. Usuário seleciona opção "INCLUIR"
 4. Usuário digita o CPF do aluno, sistema valida a regra RN1, se já for cadastrado o sistema pede para confirmar os dados. 
 5. Usuário escolhe a opção de SALVAR caso não tenha alterações ou de ALTERAR se houver. 
-6. Sistema exibe a tela de cadastro de aluno, com os seguintes campos: NOME, DATA_NASCIMENTO, DOCUMENTO_IDENTIFICACAO, NOME_MAE, NOME_PAI, ENDERECO, BAIRRO, CIDADE.  
+6. Sistema exibe a tela de cadastro de aluno, com os seguintes campos: NOME, DATA_NASCIMENTO, DOCUMENTO_IDENTIFICACAO, NOME_MAE, NOME_PAI, ENDERECO, BAIRRO, CIDADE, TELEFONE_RESIDENCIAL, TELEFONE_CELULAR.   
 7. Usuário preenche todos os campos e clica em "SALVAR"
 8. Sistema valida as informações de acordo com a regra: RN2
 9. O sistema solicitará o cadastro do responsavel pelo aluno. 
@@ -42,6 +42,9 @@ Efetuar o cadastro de alunos no sistema
 8. COMPLEMENTO
 9. BAIRRO
 10. CIDADE
+11.CEP
+12. TELEFONE RESIDENCIAL
+13. TELEFONE CELULAR
 
 
 ### REGRAS DE NEGÓCIO
