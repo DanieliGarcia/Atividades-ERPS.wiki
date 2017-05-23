@@ -1,8 +1,8 @@
 ### NOME
-Cadastrar Turma
+Cadastrar Aluno
 
 ### DESCRIÇÃO
-Efetuar o cadastro de turmas no sistema
+Efetuar o cadastro de alunos no sistema
 
 ### ATORES
 1. Secretária
