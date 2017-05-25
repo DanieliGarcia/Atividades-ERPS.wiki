@@ -20,31 +20,44 @@ Efetua a inclusão do aluno em uma turma
 05. Usuário seleciona consulta de alunos
 06. Sistema exibe tela de consultas daquele curso
 07. Usuário seleciona alunos a ser enturmado e clica no botão enturmar
-08. Validar RN1
-09. Validar RN2
-10. Validar RN3
+08. Validar RN1 (Valida limite de alunos por turma)
+09. Validar RN2 (Valida dependência da biblioteca)
+10. Validar RN3 (Valida dependência financeira)
 11. Sistema fecha a tela de consulta
 12. Sistema vai atualizar a tela de enturmação
 13. Sistema atualiza o total de alunos matriculados
 
 ### FLUXOS ALTERNATIVOS
-**{Fluxo Alternativo}**
+**Fluxo Alternativo - Passo 08 (Valida limite de alunos por turma)**
 
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário seleciona mais alunos que permite o cadastro da turma
+2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
+3. O sistema não efetua a enturmação
+
+**Fluxo Alternativo - Passo 09 (Valida dependência da biblioteca)**
+
+1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
+2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
+3. O sistema não efetua a enturmação
+
+**Fluxo Alternativo - Passo 10 (Valida dependência financeira)**
+
+1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
+2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
+3. O sistema não efetua a enturmação
 
 ### ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
-1. {Nome}
-2. {Turno}
-3. {Curso}
-4. {Disciplina}
-5. {Ano Letivo}
+1. [TURMA](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+2. [ALUNO](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+3. DATA
+4. FUNCIONÁRIO
+
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** Valida limite de alunos por turma
  - Sistema deve consultar o numero maximo de alunos por turma
+ - Se o limite for ultrapassado o sistema deve informar
 **(RN2)** Valida dependência da biblioteca
  - Sistema não deve permitir a enturmação de alunos que possuem débitos na biblioteca
 **(RN3)** Valida dependência financeira
