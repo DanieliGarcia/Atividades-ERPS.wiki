@@ -1,7 +1,6 @@
-# TITULO
 
 ## NOME
-{Nome}
+Enturmar Aluno
 
 ### DESCRIÇÃO
 Efetua a inclusão do aluno em uma turma
@@ -11,7 +10,7 @@ Efetua a inclusão do aluno em uma turma
 
 ### PRÉ CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
-2. [Cadastrar Turma](
+2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
 
 ### FLUXO PRINCIPAL
 1. {Passo 1}
