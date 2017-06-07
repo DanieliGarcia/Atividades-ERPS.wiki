@@ -29,16 +29,23 @@ Efetua a inclusão de notas do aluno
 11. Validar RN2 (Valida se o aluno esta vinculado a disciplina)
 12. O sistema exibe a opção para escolha do bimestre
 13. O Usuário escolhe qual bimestre deseja inserir a nota
-14. O Usuário digita qual a nota do aluno.
-15. Validar RN3 (Valida se a nota digitada não é nula)
-16. O sistema exibe uma tela de confirmação da nota digitada
-17. O sistema exibe uma tela com opção para o usuário digitar uma observação adicional a nota.
-18. O sistema fecha a tela de observações.
-17. O usuário pode escolher entre confirmar a nota do aluno, editar a nota do aluno ou cancelar
-18. O sistema exibe uma tela onde o usuário pode escolher digitar nova nota ou cancelar.
-19. O Usuário seleciona a opção de digitar nova nota o sistema volta para a opção 13
-20. O usuário escolhe a opção cancelar o sistema fecha a tela de digitação de notas.
-21. Sistema vai atualizar a tela de Notas de Trabalhos
+14. O Usuário escolhe o bimestre em que deseja inserir a nota e confirma
+15. O sistema exibe a listagem dos trabalhos cadastrados para a disciplina
+16. Validar RN3 (Valida os trabalhos cadastrados para a disciplina)
+16. O Usuário escolhe o trabalho em que deseja inserir a nota do aluno
+17. O Usuário confirma a seleção do trabalho em que deseja inserir a nota
+18. Validar RN4 (Valida se a data de digitação é permitida)
+19. O sistema apresenta um campo onde o usuário pode digitar a nota que deseja inserir. 
+20. O Usuário digita qual a nota do aluno.
+21. Validar RN5 (Valida se a nota digitada não é nula)
+22. O sistema exibe uma tela de confirmação da nota digitada
+23. O sistema exibe uma tela com opção para o usuário digitar uma observação adicional a nota.
+24. O sistema fecha a tela de observações.
+25. O usuário pode escolher entre confirmar a nota do aluno, editar a nota do aluno ou cancelar
+26. O sistema exibe uma tela onde o usuário pode escolher digitar nova nota ou cancelar.
+27. O Usuário seleciona a opção de digitar nova nota o sistema volta para a opção 13
+28. O usuário escolhe a opção cancelar o sistema fecha a tela de digitação de notas.
+29. Sistema vai atualizar a tela de Notas de Trabalhos
 
 
 ### FLUXOS ALTERNATIVOS
@@ -54,7 +61,22 @@ Efetua a inclusão de notas do aluno
 2. O sistema exibe uma mensagem "O aluno não está vinculado a disciplina selecionada"
 3. O sistema não efetua a seleção do aluno
 
-**Fluxo Alternativo - Passo 15 (Valida se a nota digitada não é nula)**
+**Fluxo Alternativo - Passo 16 (Valida os trabalhos cadastrados para a disciplina)**
+
+1. Usuário seleciona os trabalhos cadastrados para a disciplina
+2. O sistema exibe uma mensagem "Não existem trabalhos cadastrados para a disciplina selecionada"
+3. O sistema permite que o trabalho seja cadastrado
+4. O sistema não permite que insira a nota caso o trabalho não esteja cadastrado.
+
+**Fluxo Alternativo - Passo 18 (Valida se a data de digitação é permitida)**
+
+1. Usuário seleciona um trabalho cadastrado porém a data não está dentro do prazo estipulado
+2. O sistema exibe uma mensagem "A data de digitação para a nota já expirou solicite a liberação ao departamento"
+3. O sistema não efetua a seleção do trabalho
+4. O sistema não habilita a opção de digitação da nota
+5. O sistema apresenta tela de solicitação de liberação para o departamento
+
+**Fluxo Alternativo - Passo 21 (Valida se a nota digitada não é nula)**
 
 1. Usuário não digita a nota e confirma
 2. O sistema exibe uma mensagem "A nota é inválida por favor digite uma nota entre 0 e 10"
@@ -78,10 +100,17 @@ Efetua a inclusão de notas do aluno
  - Se o aluno não estiver vinculado a turma o sistema deve informar e solicitar a enturmação.
 [Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
 
+
 **(RN2)** Valida se o aluno esta vinculado a disciplina
  - Sistema deve consultar o vinculo do aluno com turma
  - Se o aluno não estiver vinculado a disciplina o sistema deve informar e solicitar o cadastro da disciplina.
 [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 
-**(RN3)** Valida se a nota digitada não é nula
+**(RN3)** Valida os trabalhos cadastrados para a disciplina
+- Sistema não deve permitir a digitação da nota caso não tenha trabalho cadastrado para a disciplina.
+
+**(RN4)** Valida se a data de digitação é permitida
+- Sistema não deve permitir a digitação da nota caso o prazo de digitação esteja expirado. 
+
+**(RN5)** Valida se a nota digitada não é nula
 - Sistema não deve permitir a confirmação da nota digitada se o campo estiver em branco.
