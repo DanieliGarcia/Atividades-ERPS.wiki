@@ -23,10 +23,16 @@ Efetua a inclusão de notas do aluno
 05. Usuário seleciona consulta de alunos
 06. Sistema exibe tela de consultas de alunos daquele curso
 07. Usuário seleciona alunos que deseja digitar a nota
-08. Sistema mostra as disciplinas cadastradas para a turma
-09. O Usuário seleciona a disciplina que deseja inserir a nota
-10.
-08. Validar RN1 (Valida limite de alunos por turma)
+08. Validar RN (Valida se o aluno esta vinculado a turma)
+09. Sistema mostra as disciplinas cadastradas para a turma
+10. O Usuário seleciona a disciplina que deseja inserir a nota
+11. Validar RN2 (Valida se o aluno esta vinculado a disciplina)
+12. O sistema exibe a opção para escolha do bimestre
+13. O Usuário escolhe qual bimestre deseja inserir a nota
+14. O Usuário digita qual a nota do aluno.
+15. Validar RN3 (Valida se a nota digitada não é nula)
+16. O sistema exibe uma tela de confirmação da nota digitada
+17. O usuário pode escolher entre
 09. Validar RN2 (Valida dependência da biblioteca)
 10. Validar RN3 (Valida dependência financeira)
 11. Sistema fecha a tela de consulta
