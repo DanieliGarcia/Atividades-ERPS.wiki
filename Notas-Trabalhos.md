@@ -12,16 +12,20 @@ Efetua a inclusão de notas do aluno
 ### PRÉ CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
-3. [Enturmar Aluno] (
+3. [Enturmar Aluno] (https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
+4. [Cadastrar Disciplina]
 
 ### FLUXO PRINCIPAL
-01. Usuário acessa a tela de enturmação
+01. Usuário acessa a tela de lançar notas
 02. Sistema mostra a seleção de turmas (apenas do ano letivo atual)
 03. Usuário seleciona turma desejada
-04. Sistema vai exibir aluno já enturmados naquela turma (se houve)
+04. Sistema vai exibir aluno já enturmados naquela turma
 05. Usuário seleciona consulta de alunos
-06. Sistema exibe tela de consultas daquele curso
-07. Usuário seleciona alunos a ser enturmado e clica no botão enturmar
+06. Sistema exibe tela de consultas de alunos daquele curso
+07. Usuário seleciona alunos que deseja digitar a nota
+08. Sistema mostra as disciplinas cadastradas para a turma
+09. O Usuário seleciona a disciplina que deseja inserir a nota
+10.
 08. Validar RN1 (Valida limite de alunos por turma)
 09. Validar RN2 (Valida dependência da biblioteca)
 10. Validar RN3 (Valida dependência financeira)
