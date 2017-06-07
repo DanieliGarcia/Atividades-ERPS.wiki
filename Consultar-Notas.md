@@ -1,21 +1,21 @@
- ### NOME
+### NOME
 Consultar notas
 
-> ### DESCRIÇÃO
+### DESCRIÇÃO
 Consultar as Notas do Aluno
 
-> ### ATORES
-- 1. Professor
-- 2. Aluno
+### ATORES
+1. Professor
+2. Aluno
 
-> ### PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
 3. [Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
 4. [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 5. [Cadastrar Professor](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Professor)
 6. [Notas Trabalho]
-7. [Notas Avaliação]
+7. [Notas Avaliação](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Nota-Avalia%C3%A7%C3%B5es)
 
 > ### FLUXO PRINCIPAL
 1. Aluno acessa o sistema com o seu login e senha
