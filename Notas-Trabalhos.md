@@ -12,8 +12,8 @@ Efetua a inclusão de notas do aluno
 ### PRÉ CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
-3. [Enturmar Aluno] (https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
-4. [Cadastrar Disciplina]
+3. [Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
+4. [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 
 ### FLUXO PRINCIPAL
 01. Usuário acessa a tela de lançar notas
