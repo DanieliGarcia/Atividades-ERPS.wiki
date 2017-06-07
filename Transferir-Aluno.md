@@ -11,7 +11,7 @@ Efetua a transferência do aluno entre turmas
 ### PRÉ CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
-3. [Enturmar Aluno]
+3. [Enturmar Aluno] (https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
 
 ### FLUXO PRINCIPAL
 01. Usuário acessa a tela de transferência de alunos
@@ -21,37 +21,46 @@ Efetua a transferência do aluno entre turmas
 05. Sistema vai exibir aluno já enturmados naquela turma (se houver)
 06. Usuário seleciona consulta de alunos
 07. Sistema exibe tela de consultas daquele curso
-08. Usuário seleciona alunos a ser enturmado e clica no botão enturmar
-08. Validar RN1 (Valida limite de alunos por turma)
-09. Validar RN2 (Valida dependência da biblioteca)
-10. Validar RN3 (Valida dependência financeira)
-11. Sistema fecha a tela de consulta
-12. Sistema vai atualizar a tela de enturmação
-13. Sistema atualiza o total de alunos matriculados
+08. Usuário seleciona alunos a ser transferido e clica no botão transferir
+09. Validar RN1 (Valida limite de alunos por turma)
+10. Validar RN2 (Valida dependência da biblioteca)
+11. Validar RN3 (Valida dependência financeira)
+12. Validar RN4 (Valida a confirmação da transferência)
+13. Após conferir se a transferência estiver correta, o usuário deverá escolher a opção confirmar.
+14. Sistema fecha a tela de consulta
+15. Sistema vai atualizar a tela de transferências.
+16. Sistema atualiza o total de alunos matriculados
 
 ### FLUXOS ALTERNATIVOS
-**Fluxo Alternativo - Passo 08 (Valida limite de alunos por turma)**
+**Fluxo Alternativo - Passo 09 (Valida limite de alunos por turma)**
 
 1. Usuário seleciona mais alunos que permite o cadastro da turma
 2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
-3. O sistema não efetua a enturmação
+3. O sistema não efetua a transferência.
 
-**Fluxo Alternativo - Passo 09 (Valida dependência da biblioteca)**
-
-1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
-2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
-3. O sistema não efetua a enturmação
-
-**Fluxo Alternativo - Passo 10 (Valida dependência financeira)**
+**Fluxo Alternativo - Passo 10 (Valida dependência da biblioteca)**
 
 1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
 2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
-3. O sistema não efetua a enturmação
+3. O sistema não efetua a transferência.
+
+**Fluxo Alternativo - Passo 11 (Valida dependência financeira)**
+
+1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
+2. O sistema exibe uma mensagem "Limite de aluno por turma ultrapassado"
+3. O sistema não efetua a transferência
+
+**Fluxo Alternativo - Passo 12 (Valida a confirmação da transferência)**
+
+1. Usuário seleciona um alunos que permite o cadastro da turma (VER)
+2. O sistema exibe uma mensagem com os dados da transferência para que  usuário confirme se está de acordo.
+3. O sistema não efetua a transferência
 
 ### ESTRUTURA DE DADOS
-**ENTURMAÇÃO**
-1. [TURMA](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
-2. [ALUNO](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+**TRANSFERIR ALUNO**
+1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
+2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+3. [Enturmar Aluno] (https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
 3. DATA
 4. FUNCIONÁRIO
 
@@ -64,3 +73,5 @@ Efetua a transferência do aluno entre turmas
  - Sistema não deve permitir a enturmação de alunos que possuem débitos na biblioteca
 **(RN3)** Valida dependência financeira
 - Sistema não deve permitir a enturmação de alunos que possuem débitos financeiros
+**(RN4)** Valida dependência financeira
+- Sistema deve solicitar confirmação sobre a transferência, caso as informações não estejam corretas. E reverter a transferência permitindo ao usuário que faça nova escolha.
