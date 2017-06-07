@@ -11,6 +11,7 @@ Efetua a transferência do aluno entre turmas
 ### PRÉ CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+3. [Enturmar Aluno]
 
 ### FLUXO PRINCIPAL
 01. Usuário acessa a tela de transferência de alunos
