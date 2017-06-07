@@ -9,13 +9,13 @@ Consultar as Notas do Aluno
 - 2. Aluno
 
 > ### PRÉ-CONDIÇÕES
-- [Cadastrar Aluno](Cadastrar_Aluno)
-- [Cadastrar Turma](Cadastrar_Turma)
-- [Cadastrar Professor](Cadastrar_Professor)
-- [Cadastrar Disciplina](Cadastrar_Turma)
-- [Cadastrar Curso](Cadastrar_Curso)
-- [Notas Trabalhos](Notas_Trabalho)
-- [Notas Avaliações](Notas_Avaliações)
+1. [Cadastrar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Aluno)
+2. [Cadastrar Turma](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
+3. [Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
+4. [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
+5. [Cadastrar Professor]
+6. [Notas Trabalho]
+7. [Notas Avaliação]
 
 > ### FLUXO PRINCIPAL
 1. Aluno acessa o sistema com o seu login e senha
