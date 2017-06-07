@@ -14,13 +14,13 @@ Consultar as Notas do Aluno
 3. [Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
 4. [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 5. [Cadastrar Professor](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Professor)
-6. [Notas Trabalho]
+6. [Notas Trabalho](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Notas-Trabalhos)
 7. [Notas Avaliação](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Nota-Avalia%C3%A7%C3%B5es)
 
-> ### FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 1. Aluno acessa o sistema com o seu login e senha
 2. Sistema valida RN1 - Validar dados do aluno
-3. Sistema exibe alguns opções 
+3. Sistema exibe as opções 
 4. Aluno escolhe a opção _"Consultar notas"_
 5. Sistema exibe uma tela de filtragem
 6. Aluno escolhe o ano letivo
