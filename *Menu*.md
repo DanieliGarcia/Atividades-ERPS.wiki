@@ -10,7 +10,7 @@
 - [Enturmar Aluno](Enturmar-Aluno)
 - [Transferir Aluno](Transferir-Aluno)
 - [Digitar notas dos trabalhos](Notas-Trabalhos)
-- [Digitar notas das avaliações](Nota-Avaliações)
+- [Digitar notas das avaliações](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Notas-Avalia%C3%A7%C3%B5es)
 - [Consultar notas](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Consultar-Notas)
 - [Consultar agenda de avaliações](Consultar-Agenda-Avaliação)
 - [Agendar Avaliação](Agendar-Avaliação)
