@@ -11,7 +11,7 @@
 - [Transferir Aluno](Transferir-Aluno)
 - [Digitar notas dos trabalhos](Notas-Trabalhos)
 - [Digitar notas das avaliações](Nota-Avaliações)
-- [Consultar notas](Consultar-Nota)
+- [Consultar notas](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Consultar-Notas)
 - [Consultar agenda de avaliações](Consultar-Agenda-Avaliação)
 - [Agendar Avaliação](Agendar-Avaliação)
 
