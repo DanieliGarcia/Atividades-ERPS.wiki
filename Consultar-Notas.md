@@ -24,6 +24,7 @@ Consultar as Notas do Aluno
 04. Validar RN2 (Valida se o aluno esta vinculado a disciplina)
 05. O sistema exibe uma tela com as notas separadas por bimestre
 06. O sistema exibe em modo consulta as notas de trabalhos e de avaliações
+08. Validar RN3 (Valida se existem notas cadastradas para o aluno)
 07. O sistema permite que o usuário veja em consulta os detalhes da nota
 08. O Usuário seleciona a consulta de qual nota quer detalhada
 09. O sistema exibe o detalhamento da nota.
@@ -33,6 +34,13 @@ Consultar as Notas do Aluno
 13. O sistema exibe uma tela de confirmação da solicitação e prazo para que a solicitação seja concluída
 14. O Usuário pode escolher a opção de confirmar a solicitação ou de cancelar a solicitação. 
 15. O sistema fecha a tela de consulta de notas
+16. O sistema apresenta a frequência do aluno
+17. Valida RN4 (Validar frequência do Aluno)
+18. Sistema exibe em tela a frequência
+19. O sistema exibe a média do aluno
+20. Validar RN5 (Validar média do Aluno)
+21. O sistema exibe em tela se o Aluno esta aprovado ou se está em exame
+22. O sistema fecha a consulta
 
 ### FLUXOS ALTERNATIVOS
 **Fluxo Alternativo - Passo 02 (Valida dados do Aluno)**
@@ -48,66 +56,51 @@ Consultar as Notas do Aluno
 2. O sistema exibe uma mensagem "O aluno não está vinculado a disciplina selecionada"
 3. O sistema não efetua a seleção do aluno
 
+**Fluxo Alternativo - Passo 08 (Valida se existem notas cadastradas para o aluno)**
+
+1. O sistema valida se existem notas cadastradas para o usuário, caso não haja
+2. O sistema exibe uma mensagem "Não há notas cadastradas"
+3. O sistema não efetua a consulta das notas
+
+**Fluxo Alternativo - Passo 17 (Validar frequência do Aluno)**
+
+1. O sistema valida a frequência do aluno
+2. O sistema verifica se a frequência se for <= 75% 
+3. O sistema exibe uma mensagem "Aluno reprovado por frequência insuficiente"
+
+**Fluxo Alternativo - Passo 20 (Validar média do Aluno)**
+
+1. O sistema valida a média do aluno
+2. Sistema valida se a média das notas for >= 7.0, o aluno esta "Aprovado"
+3. Sistema valida se a média das notas for < 7.0, o aluno esta "Em exame"
+
 ### ESTRUTURA DE DADOS
-**ENTURMAÇÃO**
+**CONSULTAR NOTAS**
 1. [TURMA](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
 2. [DISCIPLINA](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 3. [ALUNO](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Turmas)
-3. DATA
-4. FUNCIONÁRIO
-5. BIMESTRE
-6. ATIVIDADE
+4. BIMESTRE
+5. TRABALHO
+6. AVALIAÇÃO
 7. NOTA
-8. OBSERVAÇÃO
+8. FREQUÊNCIA
+9. SITUAÇÃO
 
 ### REGRAS DE NEGÓCIO
-**(RN1)** Valida se o aluno esta vinculado a turma
- - Sistema deve consultar o vinculo do aluno com turma
- - Se o aluno não estiver vinculado a turma o sistema deve informar e solicitar a enturmação.
-[Enturmar Aluno](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Enturmar-Aluno)
-
+**(RN1)** Valida dados do Aluno
+ - Sistema deve confirmar as informações de login e senha do aluno
+ - Se o aluno não estiver cadastrado o sistema deve solicitar que o aluno efetue o cadastro.
 
 **(RN2)** Valida se o aluno esta vinculado a disciplina
  - Sistema deve consultar o vinculo do aluno com turma
  - Se o aluno não estiver vinculado a disciplina o sistema deve informar e solicitar o cadastro da disciplina.
 [Cadastrar Disciplina](https://github.com/DanieliGarcia/Atividades-ERPS/wiki/Cadastrar-Disciplinas)
 
-**(RN3)** Valida os trabalhos cadastrados para a disciplina
-- Sistema não deve permitir a digitação da nota caso não tenha trabalho cadastrado para a disciplina.
+**(RN3)** Valida se existem notas cadastradas para o aluno
+- Sistema não deve permitir a consulta caso não hajam notas válidas cadastradas para o aluno.
 
-**(RN4)** Valida se a data de digitação é permitida
-- Sistema não deve permitir a digitação da nota caso o prazo de digitação esteja expirado. 
+**(RN4)** Validar frequência do Aluno
+- Sistema deve validar se a frequência do aluno.
 
-**(RN5)** Valida se a nota digitada não é nula
-- Sistema não deve permitir a confirmação da nota digitada se o campo estiver em branco.
-3. Sistema exibe as opções 
-4. Aluno escolhe a opção _"Consultar notas"_
-5. Sistema exibe uma tela de filtragem
-6. Aluno escolhe o ano letivo
-7. Sistema exibe as disciplinas do curso 
-8. Aluno escolhe a disciplina que deseja saber a nota
-9. Sistema mostra a média do aluno naquela disciplina
-10. Sistema valida a aprovação do aluno RN2 - Situação do aluno
-11. Aluno clica na disciplina e escolhe a opção que deseja: _"Notas dos Trabalhos"_ ou _"Notas Avaliações"
-12. Sistema redimensiona para a página que o aluno escolher para o detalhamento da nota
-13. Aluno aperta o botão _"Sair"_
-
-
-> ### ESTRUTURA DE DADOS
-**(ED1) Boletim do Aluno**
-- **1.1** [Turma](Cadastrar_Turma)
-- **1.1** [Aluno](Cadastrar_Aluno)
-- **1.1** Data
-- **1.1** Bimestre
-- **1.1** Tipo Avaliação
-- **1.1** Nota
-- **1.1** Frequência
-- **1.1** Situação do Aluno: Aprovado ou Reprovado
-
-> ### REGRAS DE NEGÓCIO
-**(RN1)** Validar dados do aluno
-- Sistema valida se os dados preenchidos são de um aluno cadastrado 
-
-**(RN2)** Validar situação do aluno
-- Sistema valida se a média das notas for >= 7.0, o aluno esta _"Aprovado"_
-- Sistema valida se a média das notas for < 7.0, o aluno esta _"Em exame"_
+**(RN5)** Validar média do Aluno
+- Sistema deve Validar média do aluno.
